@@ -11,7 +11,7 @@ export function WhyChooseUs() {
     <section className="section-padding bg-section-bg">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
-          eyebrow="I Give People Tools They Need To"
+          eyebrow="We Give People Tools They Need To"
           title="Start Feeling Better Today"
         />
 

@@ -333,7 +333,7 @@ export const services: Service[] = [
       },
       {
         question: "Will you tell me what career to choose?",
-        answer: "We will guide you to discover your own answers through self-exploration, not by prescribing a specific career.",
+        answer: "We guide you to discover your own answers through self-exploration, not by prescribing a specific career.",
       },
     ],
   },

@@ -241,7 +241,7 @@ export function AppointmentForm({
             </div>
             <DialogTitle className="text-2xl">Appointment Request Sent!</DialogTitle>
             <DialogDescription className="text-base">
-              Thank you for reaching out. Anuja Dange will confirm your
+              Thank you for reaching out. We will confirm your
               appointment within 24 hours via phone or email.
             </DialogDescription>
           </DialogHeader>

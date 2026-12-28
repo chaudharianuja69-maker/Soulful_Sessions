@@ -4,8 +4,6 @@ import {
   Phone,
   Mail,
   MapPin,
-  Instagram,
-  Linkedin,
   MessageCircle,
 } from "lucide-react";
 import { SITE_CONFIG, NAV_LINKS, FOOTER_SERVICES } from "@/utils/constants";
@@ -27,7 +25,6 @@ export function Footer() {
                 className="h-20 w-auto rounded-lg bg-white object-contain p-2"
               />
             </Link>
-            <p className="text-sm text-white/70">{SITE_CONFIG.psychologist}</p>
             <div className="flex gap-3">
               <a
                 href={SITE_CONFIG.social.whatsapp}
@@ -37,24 +34,6 @@ export function Footer() {
                 aria-label="WhatsApp"
               >
                 <MessageCircle className="h-5 w-5" />
-              </a>
-              <a
-                href={SITE_CONFIG.social.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-accent hover:text-dark-text"
-                aria-label="Instagram"
-              >
-                <Instagram className="h-5 w-5" />
-              </a>
-              <a
-                href={SITE_CONFIG.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-white/10 transition-colors hover:bg-accent hover:text-dark-text"
-                aria-label="LinkedIn"
-              >
-                <Linkedin className="h-5 w-5" />
               </a>
             </div>
           </div>
@@ -102,7 +81,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="mb-4 font-heading text-lg font-semibold">Contact Me</h3>
+            <h3 className="mb-4 font-heading text-lg font-semibold">Contact Us</h3>
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-sm text-white/70">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-accent" />

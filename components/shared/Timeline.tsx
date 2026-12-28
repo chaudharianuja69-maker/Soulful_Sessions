@@ -10,6 +10,7 @@ interface TimelineProps {
   steps: TimelineStep[];
   title?: string;
   subtitle?: string;
+  eyebrow?: string;
 }
 
 function StepIcon({ name }: { name: string }) {
@@ -24,12 +25,13 @@ export function Timeline({
   steps,
   title = "Know How Process Works",
   subtitle = "Starting your healing journey is simple. Just three easy steps.",
+  eyebrow = "Want To Get Started",
 }: TimelineProps) {
   return (
     <section className="section-padding bg-section-bg">
       <div className="mx-auto max-w-4xl">
         <SectionHeading
-          eyebrow="Want To Get Started"
+          eyebrow={eyebrow}
           title={title}
           subtitle={subtitle}
         />

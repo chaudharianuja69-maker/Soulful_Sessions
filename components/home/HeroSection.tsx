@@ -9,7 +9,7 @@ import { fadeUp } from "@/utils/animations";
 
 export function HeroSection() {
   return (
-    <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden bg-gradient-to-b from-green-dark via-primary to-primary">
+    <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden bg-gradient-to-br from-green-dark via-primary to-green-mid">
       <div className="relative z-10 mx-auto max-w-5xl px-4 py-24 text-center md:px-8">
         <motion.h1
           variants={fadeUp}
@@ -21,16 +21,6 @@ export function HeroSection() {
           <br />
           There Is Mental Health
         </motion.h1>
-
-        <motion.p
-          variants={fadeUp}
-          initial="hidden"
-          animate="visible"
-          transition={{ delay: 0.15 }}
-          className="mx-auto mt-6 max-w-2xl text-lg text-white/90 md:text-xl"
-        >
-          with {SITE_CONFIG.psychologist}
-        </motion.p>
 
         <motion.p
           variants={fadeUp}
@@ -61,7 +51,7 @@ export function HeroSection() {
             variant="outline"
             className="border-white bg-transparent text-white hover:bg-white hover:text-primary"
           >
-            <Link href="/about">Read My Story</Link>
+            <Link href="/about">About Us</Link>
           </Button>
         </motion.div>
       </div>

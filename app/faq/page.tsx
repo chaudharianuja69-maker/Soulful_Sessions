@@ -13,7 +13,7 @@ const additionalFaq = [
   {
     question: "What should I expect in my first session?",
     answer:
-      "Your first session is about getting to know each other. Anuja Dange will ask about your concerns, history, and goals. It's a safe space to share at your own pace — no pressure.",
+      "Your first session is about getting to know each other. We will ask about your concerns, history, and goals. It's a safe space to share at your own pace — no pressure.",
   },
   {
     question: "Are sessions online or in-person?",
