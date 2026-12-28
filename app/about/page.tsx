@@ -4,7 +4,7 @@ import AboutPageClient from "./AboutPageClient";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Learn about Anuja Dange, clinical psychologist and founder of Soulful Sessions. Education, experience, and therapeutic philosophy.",
+    "Learn about Soulful Sessions, our approach and therapeutic philosophy.",
 };
 
 export default function Page() {

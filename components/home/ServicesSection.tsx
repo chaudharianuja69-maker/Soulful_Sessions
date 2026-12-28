@@ -11,8 +11,8 @@ export function ServicesSection() {
     <section className="section-padding bg-white">
       <div className="mx-auto max-w-7xl">
         <SectionHeading
-          eyebrow="How I Help People"
-          title="My Areas Of Expertise"
+          eyebrow="How We Help People"
+          title="Our Areas Of Expertise"
           subtitle="Personalized therapy approaches designed to meet your unique needs and goals."
         />
 

@@ -33,8 +33,9 @@ export default function TermsPage() {
             Services
           </h2>
           <p>
-            We provide psychological counseling and therapeutic services, 
-            which are not a substitute for emergency medical care.
+            {SITE_CONFIG.name} provides psychological counseling and therapy
+            services. Our services are not a substitute for emergency medical
+            care or psychiatric intervention.
           </p>
 
           <h2 className="mt-8 font-heading text-2xl font-semibold text-dark-text">

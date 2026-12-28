@@ -1,8 +1,8 @@
 const WHATSAPP_NUMBER = "919326257650";
 
-const WHATSAPP_MESSAGE = `Hi! 
-Thank you for reaching out to Anuja Dange. I'm glad you've taken this first step.
-To help me understand your needs and schedule your online therapy session, please share the following details:
+const WHATSAPP_MESSAGE = `Hi! \u{1F44B}
+Thank you for reaching out to Soulful Sessions. We're glad you've taken this first step.
+To help us understand your needs and schedule your online therapy session, please share the following details:
 * Name:
 * Age:
 * Contact Number:
@@ -10,19 +10,18 @@ To help me understand your needs and schedule your online therapy session, pleas
 * City:
 * Reason for Seeking Therapy:
 * Preferred Date & Time for the Session:
-Once I receive your details, I'll get back to you as soon as possible to confirm your appointment.
-Looking forward to connecting with you. `;
+Once we receive your details, we'll get back to you as soon as possible to confirm your appointment.
+Looking forward to connecting with you. \u{1F33F}`;
 
 export const SITE_CONFIG = {
   name: "Soulful Sessions",
-  psychologist: "Anuja Dange",
   tagline: "A safe space for your inner world.",
   description:
-    "Compassionate psychological support by Anuja Dange. Individual therapy, couples therapy, teen therapy, and corporate workshops.",
+    "Compassionate psychological support by Soulful Sessions. Individual therapy, couples therapy, teen therapy, and corporate workshops.",
   url: "https://soulfulsessions.in",
   phone: "+91 93262 57650",
   whatsapp: WHATSAPP_NUMBER,
-  email: "soulfulsessions147@gmail.com",
+  email: "Soulfulsessions147@gmail.com",
   address: "Thane, Mumbai, Maharashtra",
   workingHours: {
     weekdays: "Mon - Sat: 10:00 AM - 7:00 PM",
@@ -32,8 +31,6 @@ export const SITE_CONFIG = {
   sessionDuration: "50 minutes",
   social: {
     whatsapp: `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`,
-    instagram: "https://www.instagram.com/anuja.pitre/",
-    linkedin: "https://www.linkedin.com/in/anuja-dange-2359b377/",
   },
 } as const;
 

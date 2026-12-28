@@ -6,7 +6,7 @@ import { SITE_CONFIG } from "@/utils/constants";
 export const metadata: Metadata = {
   title: "Book Appointment",
   description:
-    "Book your therapy session with Anuja Dange at Soulful Sessions. Individual, couple, teen therapy and corporate workshops available.",
+    "Book your therapy session at Soulful Sessions. Individual, couple, teen therapy and corporate workshops available.",
 };
 
 export default function BookAppointmentPage() {

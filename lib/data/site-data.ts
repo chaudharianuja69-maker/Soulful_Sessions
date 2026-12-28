@@ -1,27 +1,21 @@
 import type { FAQItem, Testimonial, Concern, Feature, TimelineStep, TherapyService } from "@/types";
 
-export const doctor = {
-  name: "Anuja Dange",
-  title: "Mental Health Counsellor",
-  image: "/counselling-session.png",
+export const practice = {
+  name: "Soulful Sessions",
   shortBio:
-    "With over 7 years of experience across educational institutions and companies, I integrate my passion for psychology into both therapeutic practice and academic teaching — helping children, adolescents, and adults navigate stress, anxiety, trauma, and relationship concerns.",
-  fullBio: `With over 7 years of experience across educational institutions, and companies, I integrate my passion for psychology into both therapeutic practice and academic teaching.
+    "Compassionate, evidence-based psychological support for children, adolescents, and adults navigating stress, anxiety, trauma, and relationship concerns.",
+  fullBio: `At Soulful Sessions, we work with children, adolescents, and adults, helping them manage stress, anxiety, trauma, behavioral challenges, and relationship concerns through evidence-based, inclusive, and client-centered approaches.
 
-As a Mental Health Counsellor, I work with children, adolescents, and adults, helping them manage stress, anxiety, trauma, behavioral challenges, and relationship concerns through evidence-based, inclusive, and client-centered approaches. I conduct therapy sessions and mental health workshops tailored to individual needs.
+We offer therapy sessions and mental health workshops tailored to individual needs.
 
-I believe in bridging the gap between theory and practice, in a counseling room, and creating safe spaces that foster growth, resilience, and self-awareness.
-
-Let's connect to collaborate on achieving mental wellness.`,
+We believe in bridging the gap between theory and practice, and in creating safe spaces that foster growth, resilience, and self-awareness.`,
   qualifications: [
-    "7+ years of experience across educational institutions and corporate settings",
     "Evidence-based, inclusive, and client-centered therapeutic approach",
-    "Works with children, adolescents, and adults",
-    "Regular mental health workshops and academic teaching",
+    "Support for children, adolescents, and adults",
+    "Mental health workshops",
   ],
-  experience: "7+ Years",
   philosophy:
-    "I believe in bridging the gap between theory and practice, creating safe spaces in the counseling room that foster growth, resilience, and self-awareness. Therapy is a collaborative journey — let's connect and work towards mental wellness together.",
+    "We believe in creating safe spaces in the counseling room that foster growth, resilience, and self-awareness. Therapy is a collaborative journey, and we work towards mental wellness together.",
 };
 
 export const concerns: Concern[] = [
@@ -153,6 +147,51 @@ export const howItWorksSteps: TimelineStep[] = [
   },
 ];
 
+export const approachSteps: TimelineStep[] = [
+  {
+    step: 1,
+    title: "Comprehensive assessment",
+    description:
+      "A detailed first conversation about your history, what you're dealing with now and what feeling well would look like for you.",
+    icon: "ClipboardList",
+  },
+  {
+    step: 2,
+    title: "Goal setting",
+    description:
+      "Together you agree on clear, specific goals, so you both know what you're working towards.",
+    icon: "Target",
+  },
+  {
+    step: 3,
+    title: "Evidence-based selection",
+    description:
+      "Your therapist chooses the approach best suited to your needs, guided by research.",
+    icon: "BookOpen",
+  },
+  {
+    step: 4,
+    title: "Behavioural change focus",
+    description:
+      "Practical coping skills, new habits to try, and small exercises between sessions.",
+    icon: "Sprout",
+  },
+  {
+    step: 5,
+    title: "Progress monitoring",
+    description:
+      "Regular check-ins on what's working, with the plan adjusted when something isn't.",
+    icon: "LineChart",
+  },
+  {
+    step: 6,
+    title: "Ongoing supervision",
+    description:
+      "Therapists receive regular clinical supervision from senior clinicians, keeping your care consistent.",
+    icon: "Users",
+  },
+];
+
 export const features: Feature[] = [
   {
     title: "Affordable",
@@ -166,7 +205,7 @@ export const features: Feature[] = [
   },
   {
     title: "Qualified",
-    description: "Mental Health Counsellor.",
+    description: "Mental health counselling.",
     icon: "Award",
   },
   {
@@ -253,7 +292,7 @@ export const homeFaq: FAQItem[] = [
   {
     question: "Do you offer couples therapy?",
     answer:
-      "Yes, we do couple therapy to strengthen relationships, navigate conflict and improve communication.",
+      "Yes, couples therapy is one of our core services. We help couples improve communication, resolve conflicts, and strengthen their relationship.",
   },
   {
     question: "What is the consultation fee?",

@@ -24,7 +24,7 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.url),
   title: {
-    default: `${SITE_CONFIG.name} | ${SITE_CONFIG.psychologist}`,
+    default: `${SITE_CONFIG.name} | Compassionate Psychological Support`,
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description: SITE_CONFIG.description,
@@ -35,12 +35,11 @@ export const metadata: Metadata = {
     "counseling",
     "Thane",
     "Mumbai",
-    "Anuja Dange",
     "anxiety therapy",
     "depression counseling",
     "couples therapy",
   ],
-  authors: [{ name: SITE_CONFIG.psychologist }],
+  authors: [{ name: SITE_CONFIG.name }],
   creator: SITE_CONFIG.name,
   openGraph: {
     type: "website",

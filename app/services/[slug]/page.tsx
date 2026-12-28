@@ -140,7 +140,7 @@ export default async function ServiceDetailPage({ params }: ServicePageProps) {
 
       <CTASection
         title={`Ready to Address ${service.title}?`}
-        subtitle="Take the first step towards healing. Book a session with Anuja Dange today."
+        subtitle="Take the first step towards healing. Book a session with us today."
       />
     </div>
   );
